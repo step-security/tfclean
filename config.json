@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "takaishi/tfclean",
+    "synced_tag": "v0.0.20",
+    "synced_commit": "62a78b770b5624e53c7d2efb3687f6cf796c1925",
+    "archived": false
+  }
+}
